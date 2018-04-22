@@ -33,8 +33,10 @@ We can visualize their need with the business process diagram
 
 ## Cost Estimation & Funding Strategy
 
+***
+### Cost Estimation 
 
-
+Inserting Table here 
 
 ### Funding Strategy 
 
@@ -43,6 +45,7 @@ We can visualize their need with the business process diagram
 * Marketing and Advertising – Collecting funds by advertising the game through Social Media and promotional offers.
 
 * Organizing small events to collect fund
+
 * Bank loans (if necessary)
 
 
