@@ -60,4 +60,21 @@ For this task a Disciplined Agile Development Process (DAD) will be followed. Th
 
 Each of the members in the group are expected to be fully aware of their capabilities and should only take up responsibilities which they can successfully complete. Each member should plan their own work and take responsibility for their actions.
 
+### Team Makeup ( Resouring Plan ) 
+For the Distinction task the formation of the group consist of two memebers from the exisiting DP1 group.
+* Atiqul
+* Isal
+
+### Budget Constraints 
+
+< Image needs to be added> 
+
+### Communication Plans 
+
+For Communication purposes we will be using Slack where a new channel will be created especially for the Pac- Man Project
+Where the team is told to actively exchange ideas and issues they are facing 
+
+### Escalation Procedures
+
+
 
