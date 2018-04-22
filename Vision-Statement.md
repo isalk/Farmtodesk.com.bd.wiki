@@ -48,6 +48,13 @@ Inserting Table here
 
 * Bank loans (if necessary)
 
+## Assumptions
+***
+
+Software developers make assumptions constantly about the interpretation of requirements, design decisions, etc. These assumptions they make at the beginning of the software development, can differ throughout the development phase.
+
+During the game development we make many assumptions, while doing this we take into factor that we will not face any risks or we will not exceed the allocated budget.
+
 ## Software development process
 ***
 
