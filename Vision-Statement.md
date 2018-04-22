@@ -53,10 +53,10 @@ Inserting Table here
 
 For this task a Disciplined Agile Development Process (DAD) will be followed. The following members have for the project is as follows as follows: -
 
-Agile Coach – Mrs.Swe Te Fu
-Product Owner/ Team Member – Atiq 
-Project Leader/ Team Member – Isal
-Team Members - Isal & Atiqul 
+* Agile Coach – Mrs.Swe Te Fu
+* Product Owner/ Team Member – Atiq 
+* Project Leader/ Team Member – Isal
+* Team Members - Isal & Atiqul 
 
 Each of the members in the group are expected to be fully aware of their capabilities and should only take up responsibilities which they can successfully complete. Each member should plan their own work and take responsibility for their actions.
 
