@@ -27,6 +27,8 @@ The game contains a red rectangular box acting as its border and there are obsta
 PacMan Organization would like to have this game completed within two months of working days. They also have a limited budget of 2500$. The stakeholder’s goals would be to make the game as famous as possible and make it consistent and handle errors efficiently.
 We can visualize their need with the business process diagram
 
+![](initial.png)
+
 
 
 ## Cost Estimation & Funding Strategy
