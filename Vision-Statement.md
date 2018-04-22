@@ -75,7 +75,13 @@ For Communication purposes we will be using Slack where a new channel will be cr
 Where the team is told to actively exchange ideas and issues they are facing 
 
 ### Escalation Procedures
+A set of procedures set in place to deal with potential problems that may arise, such as if we deal with an excessive demand on the game so the amount of people downloading the game at a time is more than the predicted rate will might cause the servers to crash in that scenario there will be back up servers to ensure the consumer gets uninterrupted access to our game. 
+
 
 ### Governance Strategy
+It is necessary for all team members to use the following development tools such as 
+* Trello - For Organizing and distributing tasks 
+* Toggl  - For time tracking 
+* Slack - Communication 
 
 
