@@ -21,8 +21,27 @@ By doing these, the owner would be able to get a game which would be complete en
 ***
 The game contains a red rectangular box acting as its border and there are obstacles acting along the path acting as a maze. There is a yellow face with a mouth open which will move according to the user input, there are yellow circles around the maze where once the yellow face passes through the yellow circle points are obtained. 
 
-
-
 ## Scope/initial requirements
+
+***
+PacMan Organization would like to have this game completed within two months of working days. They also have a limited budget of 2500$. The stakeholder’s goals would be to make the game as famous as possible and make it consistent and handle errors efficiently.
+We can visualize their need with the business process diagram
+
+
+
+## Cost Estimation & Funding Strategy
+
+
+
+
+### Funding Strategy 
+
+* Online fund raising – Raising funds by publishing an alpha version of the game online and allowing users to donate through a link if the like the game 
+
+* Marketing and Advertising – Collecting funds by advertising the game through Social Media and promotional offers.
+
+* Organizing small events to collect fund
+* Bank loans (if necessary)
+
 
 
