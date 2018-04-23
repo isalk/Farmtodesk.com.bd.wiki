@@ -10,15 +10,15 @@ In Bangladesh the farmers do not earn enough although the products they sell hav
 
 ## Initial architecture
 ***
-As a suggestion/ Template we are given <> . The website is complete in terms of visual representation but it lacks functionality as important as buying something from the website itself, it also has the option of making of your own lunch box, which is also not implemented yet. It has a log in database but we highly doubt it has any product database. Basically we will be working based on this and we will implement all the features it lacks in our implementation of the website, which will be Farmtodesk.com.bd
+As a suggestion/ Template we are given https://www.farmtodesk.com.au . The website is complete in terms of visual representation but it lacks functionality as important as buying something from the website itself, it also has the option of making of your own lunch box, which is also not implemented yet. It has a login database but we highly doubt it has any product database. Basically we will be working based on this and we will implement all the features it lacks in our implementation of the website, which will be Farmtodesk.com.bd
+
 ## Scope/initial requirements
 
 ***
 Farm to Desk BG Organization would like to have this website completed within two months of working days. They also have a limited budget of 2500$. The stakeholder’s goals would be to make the website as famous as possible and make it consistent and handle errors efficiently, The website needs to be advertised among the farmers intensively as the success of this relies on the farmers.
 We can visualize their need with the business process diagram
 
-![](initial.png)
-
+<image>
 
 
 ## Cost Estimation & Funding Strategy
@@ -26,7 +26,7 @@ We can visualize their need with the business process diagram
 ***
 ### Cost Estimation 
 
-Inserting Table here 
+<Table>
 
 ### Funding Strategy 
 
@@ -37,6 +37,30 @@ Inserting Table here
 * Organizing small events to collect fund
 
 * Bank loans (if necessary)
+
+
+## Risks
+***
+Risk management is very important for any project. If we early anticipate what can go wrong, we would be able to handle problems more efficiently. In web development, things always may not work how we intend them to be working. Things can go wrong and we might need to reschedule, delay the limited time frame, which will in turn make the project budget go higher. Therefore, we should have a good enough risk management strategy so that we don’t fall victim to any of these issues. There are many techniques that we can use to find information about potential risks, such as, Brainstorming, interview, Checklist analysis, Code debugging, code analysis, documentation reviews etc.
+
+1.	Some of the farmers in the ground level at Bangladesh does not have access to internet.
+2.	In general farmers have low knowledge about technology. 
+3.	Transporting the raw product from village to the city can be an issue.
+4.	Moving to new direction from the traditional business strategy the farmers have.
+5.	Giving the product to the customers in the promised time.
+
+### Mitigation Strategies
+Mitigation strategy consists of three main components called mitigation goals, mitigation actions and an action plan for the implementation. These help us to identify, prioritize and implement actions to manage the risks.
+
+1.	Introduce the use of internet initially to 50 farmers.
+2.	Introduce how to use farmtodesk website and post about their product data online.
+3.	Initially connect with the farmers who have their own transportation for delivering the product in distant area.
+4.	Explain to the farmers how the farmtodesk will be more beneficial for them economically and help to improve their business. 
+A list of the critical project risks, mitigation strategies, and contingency plans.
+5.	Making sure there is enough available product to deliver to customer on time and there is back up delivery option for any product.
+
+### Contingency plans
+These plans involve making decisions about the management of human and financial resources and communication procedures. Contingency planning can be broken down to several questions such as, what is going to happen, what are we going to do about that, and how can prepare for that in future. We use contingency plans when there is a specific threat which is unknown. We can break down the contingency plan into few steps such as Prepare, analyses, develop, implement and review. Contingency plan must be a collaborative effort, in order to be relevant and useful.
 
 ## Assumptions
 ***
@@ -51,10 +75,9 @@ During the game development we make many assumptions, while doing this we take i
 For this task a Disciplined Agile Development Process (DAD) will be followed. The following members have for the project is as follows as follows: -
 
 * Agile Coach – Mrs.Swe Te Fu
-* Product Owner/ Team Member – Atiq 
-* Project Leader/ Team Member – Isal
-
-* Team Members - Isal & Atiqul 
+* Product Owner  – Atiq Islam
+* Project Leader – Isal Korale
+* Team Member - Tasdid Hossain
 
 Each of the members in the group are expected to be fully aware of their capabilities and should only take up responsibilities which they can successfully complete. Each member should plan their own work and take responsibility for their actions.
 
