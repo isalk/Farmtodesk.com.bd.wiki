@@ -30,11 +30,9 @@ We can visualize their need with the business process diagram
 
 ### Funding Strategy 
 
-* Online fund raising – Raising funds by publishing an alpha version of the game online and allowing users to donate through a link if the like the game 
+* Government Funding - As this system helps the economy of the country and has a massive effect of the rural people,We would be able to get funding from the goverment
 
-* Marketing and Advertising – Collecting funds by advertising the game through Social Media and promotional offers.
-
-* Organizing small events to collect fund
+* Online fund raising – We would share about our project across Bangladesh and will look forward for any donations. 
 
 * Bank loans (if necessary)
 
@@ -64,17 +62,16 @@ These plans involve making decisions about the management of human and financial
 
 ## Assumptions
 ***
+Developers make assumptions constantly about the interpretation of requirements, design decisions, etc. These assumptions they make at the beginning of the software development, can differ throughout the development phase.
 
-Software developers make assumptions constantly about the interpretation of requirements, design decisions, etc. These assumptions they make at the beginning of the software development, can differ throughout the development phase.
-
-During the game development we make many assumptions, while doing this we take into factor that we will not face any risks or we will not exceed the allocated budget.
+During the website development we make many assumptions, while doing this we take into factor that we will not face any risks or we will not exceed the allocated budget.
 
 ## Software development process
 ***
 
 For this task a Disciplined Agile Development Process (DAD) will be followed. The following members have for the project is as follows as follows: -
 
-* Agile Coach – Mrs.Swe Te Fu
+* Agile Coach – Mrs. Swee Tee Fu
 * Product Owner  – Atiq Islam
 * Project Leader – Isal Korale
 * Team Member - Tasdid Hossain
@@ -82,9 +79,10 @@ For this task a Disciplined Agile Development Process (DAD) will be followed. Th
 Each of the members in the group are expected to be fully aware of their capabilities and should only take up responsibilities which they can successfully complete. Each member should plan their own work and take responsibility for their actions.
 
 ### Team Makeup ( Resouring Plan ) 
-For the Distinction task the formation of the group consist of two memebers from the exisiting DP1 group.
-* Atiqul
-* Isal
+For the Distinction task the formation of the group consist of two members from the existing DP1 group and one additional member from another group in the same tutorial class.
+* Atiqul Islam
+* Isal Korale
+* Tasdid Hossain
 
 ### Budget Constraints 
 
@@ -92,11 +90,11 @@ For the Distinction task the formation of the group consist of two memebers from
 
 ### Communication Plans 
 
-For Communication purposes we will be using Slack where a new channel will be created especially for the Pac- Man Project
-Where the team is told to actively exchange ideas and issues they are facing 
+For Communication purposes we will be using Slack where a new channel will be created especially for the Web Site Development Project
+Where the team is told to actively exchange ideas and bring up any issues they are facing 
 
 ### Escalation Procedures
-A set of procedures set in place to deal with potential problems that may arise, such as if we deal with an excessive demand on the game so the amount of people downloading the game at a time is more than the predicted rate will might cause the servers to crash in that scenario there will be back up servers to ensure the consumer gets uninterrupted access to our game. 
+A set of procedures set in place to deal with potential problems that may arise, such as if we deal with an excessive demand on the website so the amount of people active on the website is more than the predicted rate, this may cause the servers to crash in that scenario there will be back up servers to ensure the consumer gets uninterrupted access to our website. 
 
 
 ### Governance Strategy
