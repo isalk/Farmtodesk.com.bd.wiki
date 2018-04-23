@@ -10,7 +10,7 @@ In Bangladesh the farmers do not earn enough although the products they sell hav
 
 ## Initial architecture
 ***
-![](/website.jpg)
+![](website.jpg)
 As a suggestion/ Template we are given https://www.farmtodesk.com.au . The website is complete in terms of visual representation but it lacks functionality as important as buying something from the website itself, it also has the option of making of your own lunch box, which is also not implemented yet. It has a login database but we highly doubt it has any product database. Basically we will be working based on this and we will implement all the features it lacks in our implementation of the website, which will be Farmtodesk.com.bd
 
 ## Scope/initial requirements
