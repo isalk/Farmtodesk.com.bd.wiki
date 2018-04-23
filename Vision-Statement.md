@@ -3,6 +3,7 @@
 ## Executive Summary
 ***
 ![](bd.jpg)
+
 Farm to Desk Bangladesh is a website platform that connects farmers directly with their consumers allowing them to sell their products, unlike the common middleman connecting the farmers produce to the consumer by keeping an enormous figure in profits.
 
 ## Problem 
