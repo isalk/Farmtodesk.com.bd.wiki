@@ -27,7 +27,7 @@ We can visualize their need with the business process diagram
 ***
 ### Cost Estimation 
 
-<Table>
+![](cost.jpg)
 
 ### Funding Strategy 
 
@@ -91,9 +91,7 @@ For the Distinction task the formation of the group consist of two members from 
 
 ### Budget Constraints 
 
-![](bdgt.PNG)
-
-![](cost.PNG)
+![](bdgt.jpg)
 
 ### Communication Plans 
 
