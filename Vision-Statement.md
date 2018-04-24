@@ -76,7 +76,7 @@ During the website development we make many assumptions, while doing this we tak
 
 For this task a Disciplined Agile Development Process (DAD) will be followed. The following members have for the project is as follows as follows: -
 
-* Agile Coach – Mrs. Swee Tee Fu
+* Agile Coach – Miss Swee Tee Fu
 * Product Owner  – Atiq Islam
 * Project Leader – Isal Korale
 * Team Member - Tasdid Hossain
