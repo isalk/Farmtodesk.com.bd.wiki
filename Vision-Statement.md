@@ -37,7 +37,7 @@ We can visualize their need with the business process diagram
 
 * Bank loans (if necessary)
 
-###Release Plan
+### Release Plan
 A high level gantt chart was created to plan out the direction of this project.
 ![](grantt.jpg)
 
