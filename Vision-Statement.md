@@ -20,7 +20,7 @@ As a suggestion/ Template we are given https://www.farmtodesk.com.au . The websi
 ***
 Farm to Desk BG Organization would like to have this website completed within two months of working days. They also have a limited budget of 2500$. The stakeholder’s goals would be to make the website as famous as possible and make it consistent and handle errors efficiently, The website needs to be advertised among the farmers intensively as the success of this relies on the farmers.
 We can visualize their need with the business process diagram
-![](flow.jpg)
+![](ubr.jpg)
 
 ## Cost Estimation & Funding Strategy
 
